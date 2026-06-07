@@ -1,0 +1,18 @@
+# File extensions
+*.csv
+*.pyc
+*.log
+*.txt
+*.gz
+*.sh
+
+# Keywords
+*test*
+*temp*
+
+# Specific files
+isgada_paper.pdf
+plot.py
+!setup.sh
+
+# Specific folders
